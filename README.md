@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I am Yash Sharma!
 
-<!--
-**yashkrmu26/yashkrmu26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
+- Currently learning: Python, Linux Shell Scripting, and Git/GitHub workflows.
+- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category  | Technologies |
+|-----------|--------------------------------|
+| Languages | Python, Bash / Shell Scripting |
+| Tools     | Git, GitHub, VS Code, Linux Terminal, Postman |
+| Concepts  | File Systems, Process Management, REST APIs, Markdown |
+
+## Featured Projects
+
+- [CSE103 Lab — LAB 3](https://github.com/yashkrmu26/cse103-lab-LAB3)
+
+  Git workflows, API interaction, and Markdown documentation.
+
+## Currently Working On
+
+- CSE103 Lab assignments and practical projects.
+- Improving Python programming and problem-solving skills.
+- Learning Linux commands and Git workflows.
+
+## Connect With Me
+
+- LinkedIn : [https://www.linkedin.com/in/yash-sharma-41384a434/]
+
+- Email : [yashkrmu26@gmail.com]
