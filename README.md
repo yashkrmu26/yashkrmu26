@@ -1,33 +1,40 @@
-# Hi, I am Yash Sharma!
+
+# Hi, I'm Yash Sharma!
+
+### B.Tech Computer Science and Engineering Student
+K.R. Mangalam University, Gurugram | Batch 2026–2030
 
 ## About Me
-
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
-- Currently learning: Python, Linux Shell Scripting, and Git/GitHub workflows.
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
+- Interested in software development and technology.
+- Currently strengthening my programming and problem-solving skills.
+- Learning Python, Linux, Shell Scripting, and Git/GitHub.
+- Exploring Full-Stack Development.
 
 ## Technical Skills
 
-| Category  | Technologies |
-|-----------|--------------------------------|
+| Category | Technologies |
+|---|---|
 | Languages | Python, Bash / Shell Scripting |
-| Tools     | Git, GitHub, VS Code, Linux Terminal, Postman |
-| Concepts  | File Systems, Process Management, REST APIs, Markdown |
+| Tools | Git, GitHub, VS Code, Linux, Postman |
+| Concepts | REST APIs, File Systems, Process Management, Markdown |
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/yashkrmu26/cse103-lab-LAB3)
+### 1. DeveloperPortfolio
+[View Repository](https://github.com/yashkrmu26/DeveloperPortfolio)
 
-  Git workflows, API interaction, and Markdown documentation.
+A professional developer portfolio demonstrating Linux practical work, shell scripting, API interaction, technical documentation, and career planning.
 
-## Currently Working On
+### 2. CSE103 Lab — LAB 3
+[View Repository](https://github.com/yashkrmu26/cse103-lab-LAB3)
 
-- CSE103 Lab assignments and practical projects.
-- Improving Python programming and problem-solving skills.
-- Learning Linux commands and Git workflows.
+Coursework demonstrating Git workflows, REST API interaction, and Markdown documentation.
+
+## Current Learning Goals
+- Improve Python programming and DSA fundamentals.
+- Learn databases and web development.
+- Build practical software development projects.
 
 ## Connect With Me
-
-- LinkedIn : [https://www.linkedin.com/in/yash-sharma-41384a434/]
-
-- Email : [yashkrmu26@gmail.com]
+- [GitHub](https://github.com/yashkrmu26)
+- [LinkedIn](https://www.linkedin.com/in/yash-sharma-41384a434/)
